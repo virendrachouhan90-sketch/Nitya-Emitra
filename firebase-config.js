@@ -1,18 +1,19 @@
-// Firebase Console > Project settings > Your apps > Web app se values yahan paste karein.
+// Firebase Console > Project settings > Your apps > Web app config
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyCSjSDiC7YEB2WELietxHFKyZWml_Djgbk",
+  authDomain: "nitya-emitra-beawar.firebaseapp.com",
+  projectId: "nitya-emitra-beawar",
+  storageBucket: "nitya-emitra-beawar.firebasestorage.app",
+  messagingSenderId: "429219880976",
+  appId: "1:429219880976:web:8b2fcb5c8c786e9443aa95",
+  measurementId: "G-HGRB0PBC8R"
 };
 
-// Admin banane ke liye Firebase Authentication me admin ka email add karein,
-// phir Firestore /admins/{uid} document me { role: "admin" } save karein.
+// Admin banane ke liye Firebase Auth me user banayein
+// phir Firestore /admins/{uid} document me role: "admin" rakhein
 export const SHOP = {
   name: "NITYA E-MITRA",
   phone: "9636614735",
   whatsapp: "919636614735",
-  address: "Balad Road, Panchmukhi Balaji Mandir ke paas, Beawar"
+  address: "Balad Road, Panchmukhi Balaji, Beawar"
 };
