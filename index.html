@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b50"><meta name="description" content="NITYA E-MITRA Beawar - Digital Services">
+<link rel="manifest" href="manifest.webmanifest"><title>NITYA E-MITRA</title>
+<style>
+:root{--navy:#102b50;--blue:#2168a8;--gold:#f4bd45;--bg:#f3f6fa;--ink:#18283d;--muted:#68788d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Devanagari",sans-serif}
+header{background:linear-gradient(140deg,#102b50,#1e5e96);color:white;padding:18px 16px 22px;border-radius:0 0 24px 24px}
+.brand{display:flex;align-items:center;gap:12px}.logo{height:48px;width:48px;background:#fff;color:var(--navy);border-radius:14px;display:grid;place-items:center;font-size:25px;font-weight:900}
+.brand b{font-size:19px}.sub{font-size:12px;color:#d5e7fa}.hero{margin-top:18px}.hero h1{font-size:25px;line-height:1.3;margin:0 0 7px}.hero p{font-size:14px;color:#d8e8f7;margin:0}
+#headline{margin-top:15px;padding:13px;border-radius:14px;background:var(--gold);color:#17263b;font-weight:750}
+main{max-width:780px;margin:auto;padding:14px 14px 95px}.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}
+button,.btn{border:0;border-radius:11px;padding:11px 13px;background:var(--blue);color:#fff;font-weight:750;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block}
+.nav button{font-size:12px;background:#e5edf7;color:var(--navy);padding:10px 3px}
+button.alt,.btn.alt{background:#e8eef6;color:var(--navy)}button.gold{background:var(--gold);color:#17263b}
+h2{font-size:18px;margin:20px 0 11px}.card{background:#fff;padding:14px;border-radius:16px;margin:0 0 10px;box-shadow:0 3px 14px #142d4c0b}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.service{text-align:center;background:white;border-radius:15px;padding:13px 5px;font-size:13px;font-weight:700}.service span{display:block;font-size:25px;margin-bottom:5px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted{font-size:13px;color:var(--muted)}.price{font-weight:850;color:var(--blue)}
+input,textarea,select{width:100%;padding:11px;border:1px solid #d5dfeb;border-radius:10px;font:inherit;margin:5px 0 11px;background:#fff;color:var(--ink)}
+label{font-size:13px;font-weight:700}textarea{min-height:78px}.hidden{display:none!important}
+.pill{font-size:11px;font-weight:800;background:#e8f2ff;color:#2168a8;border-radius:30px;padding:4px 9px}
+.ad img{width:100%;max-height:250px;object-fit:cover;border-radius:11px;margin-top:8px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.gallery img{width:100%;height:145px;object-fit:cover;border-radius:12px}
+footer{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #e3e9f0;display:flex;justify-content:space-around;padding:8px 2px calc(8px + env(safe-area-inset-bottom));z-index:5}
+footer button{background:transparent;color:var(--navy);font-size:11px;padding:6px}
+.notice{background:#fff8e6;border:1px solid #f0d78a;border-radius:12px;padding:11px;font-size:12px;color:#6d541a}
+.status{font-size:12px;color:#d8e8f7;margin-left:auto}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header><div class="brand"><div class="logo">N</div><div><b>NITYA E-MITRA</b><div class="sub">DIGITAL SERVICES • BEAWAR</div></div><span class="status" id="conn">Connecting…</span></div>
+<div class="hero"><h1>आपकी सभी ऑनलाइन सेवाएँ,<br>अब एक जगह!</h1><p>सरकारी एवं डिजिटल सेवाओं के लिए आपका अपना डिजिटल साथी।</p></div>
+<div id="headline">✨ नए ऑफर और जरूरी अपडेट यहाँ देखें।</div></header>
+<main>
+<div class="nav"><button onclick="page('home')">🏠 होम</button><button onclick="page('services')">🛠️ सेवाएँ</button><button onclick="page('rates')">💰 रेट</button><button onclick="page('contact')">📞 संपर्क</button></div>
+<section id="home"><div class="row"><h2>विज्ञापन एवं ऑफर</h2><span class="pill">LATEST</span></div><div id="ads"><div class="card muted">लोड हो रहा है…</div></div>
+<h2>मुख्य सेवाएँ</h2><div class="grid"><div class="service"><span>🪪</span>आधार सेवा</div><div class="service"><span>📇</span>जन आधार</div><div class="service"><span>💳</span>PAN कार्ड</div><div class="service"><span>🖨️</span>प्रिंटिंग</div><div class="service"><span>📸</span>फोटो सेवा</div><div class="service"><span>📄</span>पेंशन सत्यापन</div></div>
+<h2>फोटो गैलरी</h2><div id="homeGallery" class="gallery"></div><div class="card" style="margin-top:15px"><b>जानकारी चाहिए?</b><p class="muted">अपनी जरूरत बताकर WhatsApp पर Enquiry भेजें।</p><button onclick="page('enquiry')">Enquiry भेजें</button></div></section>
+<section id="services" class="hidden"><h2>हमारी सेवाएँ</h2><div class="grid"><div class="service">🪪<br>आधार कार्ड एवं प्रिंट</div><div class="service">📇<br>जन आधार</div><div class="service">💳<br>PAN आवेदन</div><div class="service">🖨️<br>B/W प्रिंट</div><div class="service">🌈<br>कलर प्रिंट</div><div class="service">📸<br>पासपोर्ट फोटो</div><div class="service">📑<br>लैमिनेशन</div><div class="service">👵<br>पेंशन सत्यापन</div><div class="service">📝<br>ऑनलाइन फॉर्म</div></div></section>
+<section id="rates" class="hidden"><h2>रेट लिस्ट</h2><div id="rateList"></div><p class="muted">रेट और सरकारी शुल्क की पुष्टि काम शुरू करने से पहले करें।</p></section>
+<section id="gallery" class="hidden"><h2>फोटो गैलरी</h2><div id="galleryGrid" class="gallery"></div></section>
+<section id="enquiry" class="hidden"><h2>Customer Enquiry</h2><div class="card"><label>नाम</label><input id="cn" placeholder="अपना नाम"><label>मोबाइल नंबर</label><input id="cp" inputmode="numeric" placeholder="10 अंकों का नंबर"><label>सेवा</label><select id="cs"><option>आधार सेवा</option><option>जन आधार</option><option>PAN कार्ड</option><option>प्रिंटिंग / फोटो</option><option>पेंशन सत्यापन</option><option>अन्य</option></select><label>संदेश</label><textarea id="cm" placeholder="अपनी जरूरत लिखें"></textarea><button onclick="enquiry()">WhatsApp पर भेजें</button></div></section>
+<section id="contact" class="hidden"><h2>संपर्क करें</h2><div class="card"><b>NITYA E-MITRA</b><p>📍 Balad Road, पंचमुखी बालाजी मंदिर के पास, Beawar</p><p>📞 9636614735</p><a class="btn" href="https://wa.me/919636614735" target="_blank">WhatsApp करें</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Panchmukhi+Balaji+Temple+Beawar" target="_blank">Map देखें</a></div></section>
+<section id="admin" class="hidden"><h2>🔐 Admin Panel</h2><div class="card" id="authBox"><p class="muted">दुकान के मालिक के लिए सुरक्षित लॉगिन।</p><label>Admin Email</label><input id="email" type="email" placeholder="आपका ईमेल"><label>Password</label><input id="password" type="password" placeholder="पासवर्ड"><button onclick="login()">Login</button> <button class="alt" onclick="signup()">पहली बार Admin बनाएँ</button></div>
+<div id="adminBox" class="hidden"><div class="row"><b id="adminWho"></b><button class="alt" onclick="logout()">Logout</button></div>
+<div class="notice">Admin अकाउंट को Firebase Console में Admin role देना जरूरी है। केवल अधिकृत Admin ही कंटेंट बदल सकेगा।</div>
+<h2>विज्ञापन जोड़ें</h2><div class="card"><label>शीर्षक</label><input id="at" placeholder="नया ऑफर"><label>विवरण</label><textarea id="ad" placeholder="ऑफर की जानकारी"></textarea><label>बैनर फोटो</label><input id="af" type="file" accept="image/*"><button onclick="publishAd()">विज्ञापन प्रकाशित करें</button></div>
+<h2>रेट लिस्ट बदलें</h2><div class="card"><label>सेवा</label><input id="rn" placeholder="सेवा का नाम"><label>कीमत ₹</label><input id="rp" type="number" placeholder="50"><button onclick="publishRate()">रेट जोड़ें</button></div>
+<h2>फोटो गैलरी</h2><div class="card"><input id="gf" type="file" accept="image/*"><button onclick="publishPhoto()">फोटो अपलोड करें</button></div>
+<h2>मुख्य ऑफर लाइन</h2><div class="card"><input id="hl" placeholder="होम स्क्रीन ऑफर लाइन"><button onclick="saveHeadline()">अपडेट करें</button></div>
+<h2>Notifications</h2><div class="card"><p class="muted">Push notifications चालू करने के लिए Firebase Cloud Messaging और VAPID key configure करनी होगी।</p><button class="alt" onclick="enableNotifications()">इस डिवाइस पर Notifications अनुमति दें</button></div>
+</div></section>
+</main><footer><button onclick="page('home')">🏠<br>होम</button><button onclick="page('rates')">💰<br>रेट</button><button onclick="page('gallery')">🖼️<br>गैलरी</button><button onclick="page('enquiry')">✉️<br>Enquiry</button><button onclick="page('admin')">⚙️<br>Admin</button></footer>
+<script type="module" src="app.js"></script></body></html>
